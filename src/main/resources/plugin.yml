@@ -1,0 +1,4 @@
+name: BungeeCoordinator
+main: sh.pwny.bungee_coordinator.BungeeCoordinator
+version: 0.1.0
+author: tokii
